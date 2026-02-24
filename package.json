@@ -1,0 +1,11 @@
+{
+    "name": "shelfsight-frontend",
+    "version": "1.0.0",
+    "description": "Frontend for ShelfSight AI Retail Platform",
+    "scripts": {
+        "dev": "streamlit run frontend/dashboard.py",
+        "start": "streamlit run frontend/dashboard.py"
+    },
+    "dependencies": {},
+    "private": true
+}
